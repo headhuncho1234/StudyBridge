@@ -363,7 +363,7 @@ export default function ProfileScreen() {
   const handleDeleteAccount = () => {
     Alert.alert(
       'Delete Account',
-      'To permanently delete your account and all data, please email support@studybridge.app with the subject "Account Deletion Request".',
+      'To permanently delete your account and all data, please email info@scuhub.org with the subject "Account Deletion Request".',
       [
         { text: 'Cancel', style: 'cancel' },
         {
@@ -678,7 +678,7 @@ export default function ProfileScreen() {
               <TouchableOpacity
                 style={styles.menuItem}
                 activeOpacity={0.7}
-                onPress={() => Alert.alert('Help & Support', 'Email us at support@studybridge.app for help.')}
+                onPress={() => Alert.alert('Help & Support', 'Email us at info@scuhub.org for help.')}
               >
                 <Text style={styles.rowIcon}>❓</Text>
                 <Text style={styles.menuLabel}>Help & Support</Text>
