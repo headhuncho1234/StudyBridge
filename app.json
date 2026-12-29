@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "StudyBridge",
+    "name": "ScuHub",
     "scheme": "studybridge",
     "slug": "StudyBridge",
     "version": "1.0.0",
@@ -34,7 +34,7 @@
       [
         "expo-image-picker",
         {
-          "photosPermission": "StudyBridge needs access to your photos so you can set a profile picture."
+          "photosPermission": "ScuHub needs access to your photos so you can set a profile picture."
         }
       ]
     ]

@@ -36,7 +36,7 @@ export default function SplashScreen() {
   return (
     <GradientBackground style={styles.container}>
       <Animated.View style={{ opacity: fadeAnim, transform: [{ scale: scaleAnim }] }}>
-        <Text style={styles.logo}>StudyBridge</Text>
+        <Text style={styles.logo}>ScuHub</Text>
         <Text style={styles.tagline}>Your path to higher education</Text>
       </Animated.View>
     </GradientBackground>

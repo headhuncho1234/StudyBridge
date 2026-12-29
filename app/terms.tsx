@@ -18,9 +18,9 @@ export default function TermsScreen() {
         <ScrollView style={styles.scroll} showsVerticalScrollIndicator={false}>
           <Text style={styles.sectionTitle}>1. Platform Purpose</Text>
           <Text style={styles.body}>
-            StudyBridge is an educational technology platform that provides students with access to scholarship
+            ScuHub is an educational technology platform that provides students with access to scholarship
             information, resources, and tools to support their higher education journey. We are not a scholarship
-            provider, financial aid office, or accredited educational institution. StudyBridge may partner with
+            provider, financial aid office, or accredited educational institution. ScuHub may partner with
             colleges, universities, and other educational institutions to surface opportunities for students.
             However, any such partnership does not guarantee admission, enrollment, or the awarding of any
             scholarship or financial aid to any user. All admission and scholarship decisions remain solely
@@ -29,14 +29,14 @@ export default function TermsScreen() {
 
           <Text style={styles.sectionTitle}>2. No Guarantee of Awards</Text>
           <Text style={styles.body}>
-            StudyBridge does NOT guarantee that any user will receive, win, or be awarded any scholarship listed
+            ScuHub does NOT guarantee that any user will receive, win, or be awarded any scholarship listed
             or referenced on this platform. Access to scholarship information does not constitute eligibility,
             selection, or award. All scholarship decisions are made solely by the respective awarding organizations.
           </Text>
 
           <Text style={styles.sectionTitle}>3. Accuracy of Information</Text>
           <Text style={styles.body}>
-            While we strive to maintain accurate and current scholarship information, StudyBridge makes no
+            While we strive to maintain accurate and current scholarship information, ScuHub makes no
             warranties regarding the completeness, accuracy, or timeliness of any listings. Users are responsible
             for independently verifying all scholarship details, deadlines, and requirements directly with the
             awarding organization.
@@ -52,29 +52,29 @@ export default function TermsScreen() {
 
           <Text style={styles.sectionTitle}>5. International Students</Text>
           <Text style={styles.body}>
-            StudyBridge provides information relevant to international students pursuing U.S. higher education.
+            ScuHub provides information relevant to international students pursuing U.S. higher education.
             Users are responsible for understanding and complying with all visa, immigration, and enrollment
-            requirements applicable to their individual circumstances. StudyBridge is not an immigration advisor
+            requirements applicable to their individual circumstances. ScuHub is not an immigration advisor
             and does not provide legal or immigration counsel.
           </Text>
 
           <Text style={styles.sectionTitle}>6. Privacy & Data</Text>
           <Text style={styles.body}>
-            By using StudyBridge, you consent to the collection and use of your information as described in our
+            By using ScuHub, you consent to the collection and use of your information as described in our
             Privacy Policy. We do not sell your personal data to third parties. Your information is used solely
             to improve your experience on the platform and deliver relevant scholarship matches.
           </Text>
 
           <Text style={styles.sectionTitle}>7. Limitation of Liability</Text>
           <Text style={styles.body}>
-            StudyBridge and its affiliates shall not be liable for any direct, indirect, incidental, or
+            ScuHub and its affiliates shall not be liable for any direct, indirect, incidental, or
             consequential damages arising from your use of the platform, including but not limited to missed
             scholarship deadlines, rejected applications, or reliance on inaccurate information.
           </Text>
 
           <Text style={styles.sectionTitle}>8. Changes to Terms</Text>
           <Text style={styles.body}>
-            StudyBridge reserves the right to modify these Terms & Conditions at any time. Continued use of
+            ScuHub reserves the right to modify these Terms & Conditions at any time. Continued use of
             the platform following any changes constitutes acceptance of the revised terms. Users will be
             notified of material changes via the app.
           </Text>
